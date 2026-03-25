@@ -1,0 +1,50 @@
+cd Recursos
+dir
+cd ..
+cd Scripts
+ren script1.bat main.bat
+dir
+move "Scripts\Recursos" .
+move "Scripts\Recursos" 
+cd ..
+ "C:\Users\Camile\ProjetoSoftware\Scripts\Recursos" .
+move "Scripts\Recursos" .
+Sim
+dir
+cd Scripts
+dir
+del Recursos
+dir
+cd ..
+del Backup
+S
+dir
+rd Backup
+dir
+cd..
+copy ProjetoSoftware 
+dir
+copy ProjetoSoftware C:\Users\Camile
+Sim
+dir
+xcopy /s /i ProjetoSoftware ProjetoSoftware_Backup
+dir
+history > historico.txt
+doskey /history > historico.txt
+historico.txt
+cd ProjetoSoftware
+git init
+git add .
+git commit -m "Atividade S1_R1 - AT2_SOP"
+git config --global user.name "camiletambolato"
+git config --global user.email "tambolatocamile@gmail.com"
+git config --list
+git commit -m "Atividade S1_R1 - AT2_SOP"
+git remote add origin https://github.com/camiletambolato/S1_R1---AT2_SOP.git
+git branch -M main
+git push -u origin main
+doskey /history > historico.txt
+history > historico.txt
+notepad historico.txt
+dir
+doskey /history > historico.txt
